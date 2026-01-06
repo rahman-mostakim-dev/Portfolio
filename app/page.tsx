@@ -6,7 +6,6 @@ import { StatsSection } from "@/components/stats-section"
 import { PortfolioSection } from "@/components/portfolio-section"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { CTASection } from "@/components/cta-section"
-import { BlogSection } from "@/components/blog-section"
 import { Footer } from "@/components/footer"
 
 export default function Home() {
@@ -20,7 +19,6 @@ export default function Home() {
       <PortfolioSection />
       <TestimonialsSection />
       <CTASection />
-      <BlogSection />
       <Footer />
     </main>
   )

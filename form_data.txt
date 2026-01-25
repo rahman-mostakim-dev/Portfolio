@@ -1,0 +1,72 @@
+# Portfolio Content Form
+
+# ---------------------------------------------------------
+# 1. IDENTITY
+# ---------------------------------------------------------
+Full Name: Mostakim Rahman
+
+Role / Tagline: Frontend Developer crafting interactive, performance-driven web experiences
+
+
+# ---------------------------------------------------------
+# 2. ABOUT ME
+# ---------------------------------------------------------
+Bio:
+I’m a frontend-focused developer who cares deeply about clarity, performance, and interaction.
+I enjoy turning complex ideas into clean, intuitive interfaces with purposeful motion.
+Currently expanding into system design and backend fundamentals while building real, production-minded projects.
+
+
+# ---------------------------------------------------------
+# 3. CONTACT INFORMATION
+# ---------------------------------------------------------
+Email: mrahmanofficial04@gmail.com
+GitHub URL: https://github.com/rahman-mostakim-dev
+LinkedIn URL: https://www.linkedin.com/in/rahman-mostakim/
+
+
+# ---------------------------------------------------------
+# 4. TECH STACK
+# ---------------------------------------------------------
+
+Tech 1: JavaScript - Core language for building interactive, event-driven web applications  
+Tech 2: TypeScript - Strongly typed JavaScript for scalable and predictable frontend systems  
+Tech 3: React - Component-based UI development with modern hooks and state patterns  
+Tech 4: Next.js - Full-stack React framework with routing, rendering, and performance optimization  
+Tech 5: Tailwind CSS - Utility-first styling for fast, consistent, and maintainable UI design  
+Tech 6: Three.js / R3F - GPU-accelerated 3D graphics and interactive visual experiences
+
+Supporting Skills:
+Git, VS Code, Svelte, FastAPI, MongoDB, Docker, Linux, Figma, Photoshop, Clerk
+
+
+# ---------------------------------------------------------
+# 5. PROJECTS (Optional - MVP)
+# ---------------------------------------------------------
+
+# Project A
+Project Name: MuslimIlm
+One-line Problem/Solution:
+Built a structured directory platform to organize and surface Islamic knowledge resources in a clean, searchable interface.
+Tech Used (comma separated):
+Next.js, React, TypeScript, Tailwind CSS
+Link (Live or Repo):
+muslimilm.vercel.app
+
+
+# Project B
+Project Name: Shoe E-Commerce (Demo)
+One-line Problem/Solution:
+Developed a demo e-commerce experience focused on product presentation, layout clarity, and user interaction flow.
+Tech Used (comma separated):
+React, JavaScript, Tailwind CSS
+Link (Live or Repo):
+shoe-ecommerce.vercel.app
+
+
+# ---------------------------------------------------------
+# 6. PERSONAL INTERESTS
+# ---------------------------------------------------------
+Interest 1: Photography
+Interest 2: Cooking
+Interest 3: Cybersecurity

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { scrollToSection } from "@/lib/scroll";
 import { useState, useEffect } from "react";
@@ -35,8 +36,15 @@ export function Navbar() {
     >
       <button 
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        className="text-xl font-heading font-bold tracking-tight opacity-0 sm:opacity-100 transition-opacity hover:opacity-80 text-foreground"
+        className="flex items-center gap-3 text-xl font-heading font-bold tracking-tight opacity-0 sm:opacity-100 transition-opacity hover:opacity-80 text-foreground"
       >
+        <Image 
+          src="/hydra.svg" 
+          alt="Hydra Logo" 
+          width={32} 
+          height={32}
+          className="w-8 h-8"
+        />
         Mostakim Rahman
       </button>
 
